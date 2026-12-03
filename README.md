@@ -1,0 +1,30 @@
+# Abid Dasurkar — Full Stack AI Engineer
+
+Full Stack AI Engineer based in **Pune, Maharashtra, India** (`Mashreq · Synechron`), specializing in **React**, **Next.js**, **TypeScript**, **Python (FastAPI)**, **Redis**, **Docker**, and **AI / Agentic Workflows**.
+
+---
+
+### Featured Projects
+
+- **[vulnerability-detector](https://github.com/abiddasurkar/vulnerability-detector)** — Full-stack API Security & Vulnerability Scanner built with **FastAPI**, **Python 3.12**, **Redis**, and **Next.js 14** featuring async recon/injection checks, live per-scan backend logs, and a Light/Dark dashboard.
+- **[document-processing-system](https://github.com/abiddasurkar/document-processing-system)** — Automated document processing system for parsing, indexing, and managing enterprise documents.
+- **[collaborative-whiteboard](https://github.com/abiddasurkar/collaborative-whiteboard)** — Real-time collaborative whiteboard web application built with React.
+- **[defi-portfolio-dashboard](https://github.com/abiddasurkar/defi-portfolio-dashboard)** & **[defi-web3-dashboard](https://github.com/abiddasurkar/defi-web3-dashboard)** — DeFi & Web3 portfolio analytics dashboards (React, TypeScript, Wagmi, Tailwind CSS).
+- **[multi-data-dashboard](https://github.com/abiddasurkar/multi-data-dashboard)** & **[dashboard-anomaly](https://github.com/abiddasurkar/dashboard-anomaly)** — Interactive real-time analytics and anomaly detection dashboards.
+- **[coupon-referral-marketplace](https://github.com/abiddasurkar/coupon-referral-marketplace)** — Full-stack coupon and referral marketplace with user rewards.
+
+---
+
+### Tech Stack
+
+- **Frontend:** React 18, Next.js 14, TypeScript, Tailwind CSS, Material-UI, Highcharts
+- **Backend & AI:** Python, FastAPI, Pydantic v2, Redis, SQLite, Node.js, Express, LLM & Agentic Workflows
+- **DevOps & Quality:** Docker, GitHub Actions CI, CodeQL, Dependabot, Pytest, Jest
+
+---
+
+### Connect
+
+- **Portfolio:** [abiddasurkar.github.io/portfolio](https://abiddasurkar.github.io/portfolio)
+- **LinkedIn:** [linkedin.com/in/abiddasurkar](https://in.linkedin.com/in/abiddasurkar)
+- **GitHub:** [github.com/abiddasurkar](https://github.com/abiddasurkar)
