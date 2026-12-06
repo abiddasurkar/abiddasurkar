@@ -7,6 +7,7 @@ Full Stack AI Engineer based in **Pune, Maharashtra, India** (`Mashreq · Synech
 ### Featured Projects
 
 - **[vulnerability-detector](https://github.com/abiddasurkar/vulnerability-detector)** — Full-stack API Security & Vulnerability Scanner built with **FastAPI**, **Python 3.12**, **Redis**, and **Next.js 14** featuring async recon/injection checks, live per-scan backend logs, and a Light/Dark dashboard.
+- **[pet-adoption](https://github.com/abiddasurkar/pet-adoption)** ([Live](https://abiddasurkar.github.io/pet-adoption-frontend/)) — Full-stack Pet Adoption platform built with **React 18**, **Node.js/Express**, **MongoDB Atlas**, **Google OAuth**, and automated **GitHub Actions** CI/CD deployed on Render & GitHub Pages.
 - **[document-processing-system](https://github.com/abiddasurkar/document-processing-system)** — Automated document processing system for parsing, indexing, and managing enterprise documents.
 - **[collaborative-whiteboard](https://github.com/abiddasurkar/collaborative-whiteboard)** — Real-time collaborative whiteboard web application built with React.
 - **[defi-portfolio-dashboard](https://github.com/abiddasurkar/defi-portfolio-dashboard)** & **[defi-web3-dashboard](https://github.com/abiddasurkar/defi-web3-dashboard)** — DeFi & Web3 portfolio analytics dashboards (React, TypeScript, Wagmi, Tailwind CSS).
@@ -18,7 +19,7 @@ Full Stack AI Engineer based in **Pune, Maharashtra, India** (`Mashreq · Synech
 ### Tech Stack
 
 - **Frontend:** React 18, Next.js 14, TypeScript, Tailwind CSS, Material-UI, Highcharts
-- **Backend & AI:** Python, FastAPI, Pydantic v2, Redis, SQLite, Node.js, Express, LLM & Agentic Workflows
+- **Backend & AI:** Python, FastAPI, Pydantic v2, Redis, SQLite, MongoDB, Node.js, Express, LLM & Agentic Workflows
 - **DevOps & Quality:** Docker, GitHub Actions CI, CodeQL, Dependabot, Pytest, Jest
 
 ---
